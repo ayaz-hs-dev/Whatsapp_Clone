@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530881704990",
+    "project_id": "wapp-clone-575db",
+    "storage_bucket": "wapp-clone-575db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530881704990:android:a7f90568ff3c66ae15aa0f",
+        "android_client_info": {
+          "package_name": "com.example.wapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb4aqQOWmQq7g24OZ4ymWy3a3pzoP7JAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
